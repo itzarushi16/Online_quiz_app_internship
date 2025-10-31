@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox alignment="CENTER" spacing="12.0" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.quizapp.controller.LoginController">
+    <Label text="Online Quiz Application" style="-fx-font-size:20px; -fx-font-weight:bold;"/>
+    <TextField fx:id="txtUsername" promptText="Username" maxWidth="250"/>
+    <PasswordField fx:id="txtPassword" promptText="Password" maxWidth="250"/>
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Login" onAction="#handleLogin"/>
+        <Button text="Register" onAction="#handleRegister"/>
+    </HBox>
+    <Label fx:id="lblMessage" textFill="red"/>
+</VBox>

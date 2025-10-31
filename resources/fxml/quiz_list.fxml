@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.quizapp.controller.QuizListController">
+    <top>
+        <HBox spacing="10" padding="10">
+            <Label text="Available Quizzes" style="-fx-font-size:18px; -fx-font-weight:bold;"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Leaderboard" onAction="#openLeaderboard"/>
+        </HBox>
+    </top>
+    <center>
+        <ListView fx:id="quizList" prefWidth="600" prefHeight="400"/>
+    </center>
+    <bottom>
+        <HBox spacing="10" padding="10" alignment="CENTER_RIGHT">
+            <Button text="Take Quiz" onAction="#takeSelectedQuiz"/>
+        </HBox>
+    </bottom>
+</BorderPane>
